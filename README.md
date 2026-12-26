@@ -4,12 +4,12 @@ PS1 일본판 『SDガンダム GGENERATION』 본편과 프리미엄 디스크�
 
 | 게임 | 패치 | 설명 |
 | --- | --- | --- |
-| **SD건담 G제네레이션** (본편, SLPS-01560 Rev 1) | [v1.0 다운로드](../../releases/tag/ggeneration-v1.0) | 이 문서 |
+| **SD건담 G제네레이션** (본편, SLPS-01560 Rev 1) | [v1.0 다운로드](../../releases/tag/v1.0) | 이 문서 |
 | **SD건담 G제네레이션 프리미엄 디스크** (SLPS-01561) | [v1.0 다운로드](../../releases/tag/v1.0) | [docs/PREMIUM_DISC.md](docs/PREMIUM_DISC.md) |
 
 [기술 설명](docs/TECHNICAL_MAIN.md) · [재빌드](docs/BUILD_MAIN.md) · [글꼴](docs/FONT_CREDITS.md) · [변경 기록](CHANGELOG.md) · [권리 안내](RIGHTS.md)
 
-릴리즈에는 패치 파일 `SDGundam_GGeneration_PS1_KO_v1.0.xdelta` (약 55MB, 무압축) 하나만 있습니다. 게임 원본과 완성 이미지는 제공하지 않습니다.
+두 게임의 패치는 릴리즈 v1.0 하나에 함께 있습니다. 본편은 `SDGundam_GGeneration_PS1_KO_v1.0.xdelta` (약 55MB), 프리미엄 디스크는 `SDGundam_GGeneration_PremiumDisc_PS1_KO_v1.0.xdelta` (약 75MB)이며 모두 무압축입니다. 게임 원본과 완성 이미지는 제공하지 않습니다.
 
 ![타이틀](docs/images/main/01_title.png)
 
