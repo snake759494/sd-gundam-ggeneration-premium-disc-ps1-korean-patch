@@ -1,0 +1,29 @@
+{
+  "version": "v1.0",
+  "game": "SD Gundam - GGeneration (Premium Disc) (Japan) SLPS-01561",
+  "patches": [
+    {
+      "source_name": "SD Gundam - GGeneration (Premium Disc) (Japan).bin",
+      "result_name": "SD Gundam - GGeneration (Premium Disc) (Korean).bin",
+      "xdelta": "SDGundam_GGeneration_PremiumDisc_PS1_KO_v1.0.xdelta",
+      "xdelta_hash": {
+        "size": 78624897,
+        "md5": "648d2bbc6f3d71c9fbce2ca329b8abd4",
+        "sha1": "d6ca3d8c8175d5bd094f4bd32577b42b99ceae20",
+        "sha256": "71da2fac2315471c2ca1cf93564b806de6cf679069a98be04937ee67febb665d"
+      },
+      "source": {
+        "size": 245767536,
+        "md5": "883d57341644479fe2d067347fec3abd",
+        "sha1": "9e2ed8043b0c87391b059e51471b491eb3b3bb5e",
+        "sha256": "7a666a266461d2ba548490695757ed372df0530382c7f1535f72c58391cf974a"
+      },
+      "result": {
+        "size": 245767536,
+        "md5": "7c380ca63e935144c374fc06b8355fef",
+        "sha1": "11bea9ae30231894e99043f5af624951e481631d",
+        "sha256": "31d0bdca909eff75ad89ec25d277c122352d61a873692b5926a3c748f4f031a9"
+      }
+    }
+  ]
+}
